@@ -1,0 +1,37 @@
+# Manish Gautam
+
+> AI/ML engineer and Python backend developer finishing an MS in Computer Science at Texas Tech University (GPA 3.83, graduating Spring 2027). Based in Lubbock, Texas; open to relocation anywhere in the US and to remote work. Seeking 2027 new-grad Machine Learning Engineer, AI Engineer, NLP Engineer or Python Backend Engineer roles, and Summer 2027 internships.
+
+## Key links
+
+- [Portfolio and contact](https://www.manishgtm.com.np/): projects, research, experience, education, skills and email
+- [Resume (PDF)](https://www.manishgtm.com.np/files/Manish_Gautam_Resume.pdf)
+- [GitHub](https://github.com/itsmanishgautam)
+- [LinkedIn](https://www.linkedin.com/in/itsmanishgautam/)
+
+## Skills
+
+- Machine learning: TensorFlow, Keras, scikit-learn, transfer learning (EfficientNet-B0), NLP with spaCy, text classification, Pandas, NumPy, Jupyter.
+- Backend: Python, FastAPI, Django, SQLAlchemy, Pydantic, Alembic, REST APIs, JWT auth, role-based access control.
+- Data: SQL, MySQL, PostgreSQL, SQLite, schema design, query optimization, web scraping and data pipelines.
+- Tools: Docker, Docker Compose, Git/GitHub, Linux/Bash, Postman.
+
+## Research
+
+- Open benchmark for demographic bias in LLM resume screening (in progress, preprint planned for 2027): matched-pair resumes, LLM scoring, fairness metrics with statistical testing, and mitigation experiments. Dataset and code to be released publicly.
+
+## Projects
+
+- Transfer-learning image classifier (EfficientNet-B0, Pascal VOC 2007), Neural Networks course, Fall 2026.
+- EHCIDB, Electronic Health Care Information Database: led the FastAPI + SQLAlchemy backend, JWT/RBAC auth and Docker Compose setup for a team-built healthcare platform. https://github.com/itsmanishgautam/Emergency-Healthcare-critical-information-database-system
+- NLP & ML toolkit from internship: Keras text classifier, spaCy query bot, scrapers. https://github.com/itsmanishgautam/Python-AI-Research-Code
+- Django job search and recruitment portal. https://github.com/itsmanishgautam/jobsearching-main
+
+## Experience
+
+- Python Developer Intern (ML & NLP), Texas International College, Kathmandu, Nepal, Mar to Jun 2024.
+
+## Education
+
+- M.S. Computer Science, Texas Tech University, Lubbock, TX, 2025 to Spring 2027 (expected), GPA 3.83/4.00.
+- B.Sc. Computer Science & IT, Texas International College (Tribhuvan University), Kathmandu, Nepal, 2019 to 2024, Distinction.

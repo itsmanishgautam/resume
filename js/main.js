@@ -16,7 +16,8 @@
     const setOpen = (open) => {
       links.classList.toggle('open', open);
       toggle.setAttribute('aria-expanded', String(open));
-      toggle.innerHTML = open ? '<i class="fa-solid fa-xmark"></i>' : '<i class="fa-solid fa-bars"></i>';
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      toggle.innerHTML = open ? '<i class="fa-solid fa-xmark" aria-hidden="true"></i>' : '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
     };
     toggle.addEventListener('click', () => setOpen(!links.classList.contains('open')));
     links.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setOpen(false)));

@@ -1,0 +1,12 @@
+/* TEAM */
+Name: Manish Gautam
+Role: AI/ML Engineer & Python Backend Developer
+Education: MS Computer Science, Texas Tech University (GPA 3.83, Spring 2027)
+Location: Lubbock, Texas, USA (open to relocation and remote)
+Contact: https://www.manishgtm.com.np/#contact
+GitHub: https://github.com/itsmanishgautam
+LinkedIn: https://www.linkedin.com/in/itsmanishgautam/
+
+/* SITE */
+Last update: 2026/12/10
+Standards: HTML5, CSS3, schema.org JSON-LD

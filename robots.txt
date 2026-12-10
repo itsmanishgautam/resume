@@ -1,0 +1,5 @@
+# Manish Gautam, AI/ML Engineer & Python Backend Developer
+User-agent: *
+Allow: /
+
+Sitemap: https://www.manishgtm.com.np/sitemap.xml
