@@ -1,6 +1,6 @@
 # Manish Gautam
 
-> AI/ML engineer and Python backend developer finishing an MS in Computer Science at Texas Tech University (GPA 3.83, graduating Spring 2027). Based in Lubbock, Texas; open to relocation anywhere in the US and to remote work. Seeking 2027 new-grad Machine Learning Engineer, AI Engineer, NLP Engineer or Python Backend Engineer roles, and Summer 2027 internships.
+> AI/ML engineer and Python backend developer finishing an MS in Computer Science at Texas Tech University (GPA 3.78, graduating Spring 2027). Based in Lubbock, Texas; open to relocation anywhere in the US and to remote work. Seeking 2027 new-grad Machine Learning Engineer, AI Engineer, NLP Engineer or Python Backend Engineer roles, and Summer 2027 internships.
 
 ## Key links
 
@@ -33,5 +33,5 @@
 
 ## Education
 
-- M.S. Computer Science, Texas Tech University, Lubbock, TX, 2025 to Spring 2027 (expected), GPA 3.83/4.00.
+- M.S. Computer Science, Texas Tech University, Lubbock, TX, 2025 to May 2027 (expected), GPA 3.78/4.00.
 - B.Sc. Computer Science & IT, Texas International College (Tribhuvan University), Kathmandu, Nepal, 2019 to 2024, Distinction.
