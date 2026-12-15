@@ -104,7 +104,7 @@
         "image": { "@id": "https://www.manishgtm.com.np/#portrait" },
         "email": "mailto:itsmanishgautam@gmail.com",
         "jobTitle": ["AI/ML Engineer", "Machine Learning Engineer", "Python Backend Developer"],
-        "description": "AI/ML engineer and Python backend developer finishing an MS in Computer Science at Texas Tech University (GPA 3.78, graduating Spring 2027). Works on deep learning, transfer learning, NLP text classification and data pipelines, and builds production-style APIs with FastAPI, SQLAlchemy and Docker. Researching demographic bias in LLM-based resume screening. Open to 2027 new-grad Machine Learning Engineer, AI Engineer, NLP Engineer and Python Backend Engineer roles, in Texas, anywhere in the US, or remote.",
+        "description": "AI/ML engineer and Python backend developer finishing an MS in Computer Science at Texas Tech University (GPA 3.78, graduating Spring 2027). Works on deep learning, transfer learning, NLP text classification and data pipelines, and builds production-style APIs with FastAPI, SQLAlchemy and Docker. Currently building FairScreen, an LLM-based resume screener with a built-in bias test (in progress). Open to 2027 new-grad Machine Learning Engineer, AI Engineer, NLP Engineer and Python Backend Engineer roles, in Texas, anywhere in the US, or remote.",
         "disambiguatingDescription": "Texas Tech University MS Computer Science student and AI/ML engineer based in Lubbock, Texas; previously studied computer science in Kathmandu, Nepal.",
         "homeLocation": { "@type": "Place", "name": "Lubbock, Texas", "address": { "@type": "PostalAddress", "addressLocality": "Lubbock", "addressRegion": "TX", "addressCountry": "US" } },
         "address": { "@type": "PostalAddress", "addressLocality": "Lubbock", "addressRegion": "TX", "addressCountry": "US" },
@@ -162,7 +162,7 @@
         "@id": "https://www.manishgtm.com.np/#projects",
         "name": "Projects by Manish Gautam",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "item": { "@type": "ResearchProject", "name": "Open benchmark for demographic bias in LLM resume screening", "description": "Matched-pair resumes that differ only in signals such as names and schools, used to measure whether LLM screeners score candidates differently and to test which mitigations reduce the gap. Open dataset, evaluation harness and paper planned for 2027.", "member": { "@id": "https://www.manishgtm.com.np/#person" }, "keywords": "LLM, fairness, bias, resume screening, AI hiring, benchmark" } },
+          { "@type": "ListItem", "position": 1, "item": { "@type": "ResearchProject", "name": "FairScreen", "description": "In progress. An LLM-based resume screener that ranks applicants with cited evidence and includes a built-in demographic bias test.", "member": { "@id": "https://www.manishgtm.com.np/#person" }, "keywords": "LLM, fairness, bias, resume screening, AI hiring, benchmark" } },
           { "@type": "ListItem", "position": 2, "item": { "@type": "CreativeWork", "name": "Transfer-learning image classifier with EfficientNet-B0", "description": "ImageNet-pretrained EfficientNet-B0 adapted to detect people in Pascal VOC 2007 with a custom binary head; controlled experiments on activations, learning rates, optimizers, regularization and fine-tuning.", "author": { "@id": "https://www.manishgtm.com.np/#person" }, "dateCreated": "2026", "keywords": "deep learning, transfer learning, computer vision, EfficientNet, Python" } },
           { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareSourceCode", "name": "EHCIDB: Electronic Health Care Information Database", "description": "Healthcare records platform with a FastAPI + SQLAlchemy backend on MySQL, JWT auth, RBAC, audit logging and Docker Compose. Manish led the backend, authentication and Docker setup.", "codeRepository": "https://github.com/itsmanishgautam/Emergency-Healthcare-critical-information-database-system", "programmingLanguage": "Python", "author": { "@id": "https://www.manishgtm.com.np/#person" }, "keywords": "FastAPI, SQLAlchemy, MySQL, Docker, JWT, healthcare" } },
           { "@type": "ListItem", "position": 4, "item": { "@type": "SoftwareSourceCode", "name": "NLP & ML toolkit (internship)", "description": "TensorFlow/Keras text classifier, spaCy query bot with Levenshtein fuzzy matching, BeautifulSoup scrapers and linear regression from first principles.", "codeRepository": "https://github.com/itsmanishgautam/Python-AI-Research-Code", "programmingLanguage": "Python", "author": { "@id": "https://www.manishgtm.com.np/#person" }, "keywords": "NLP, TensorFlow, spaCy, web scraping" } },
@@ -226,7 +226,7 @@
           <p class="lede">
             I'm a machine learning engineer finishing an MS in Computer Science at <strong>Texas Tech University</strong> (GPA <strong>3.78</strong>), graduating <strong>May 2027</strong>.
             I work across deep learning, transfer learning, NLP text classification and data pipelines, and I ship Python APIs with
-            <strong>FastAPI, SQLAlchemy and Docker</strong>. Currently researching bias in LLM-based resume screening.
+            <strong>FastAPI, SQLAlchemy and Docker</strong>. Currently building FairScreen, an LLM-based resume screener with a built-in bias test.
           </p>
           <div class="hero-cta">
             <a href="files/Manish_Gautam_Resume.pdf" target="_blank" rel="noopener" title="Manish Gautam resume (PDF)" class="btn btn-primary"><i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> View resume</a>
@@ -373,22 +373,12 @@
           <p class="eyebrow"><span>02</span> Research</p>
           <h2>Auditing AI hiring tools for bias</h2>
         </header>
-        <div class="research reveal">
+        <div class="research reveal" style="grid-template-columns: 1fr;">
           <div class="research-main">
-            <p class="status-pill status-amber"><span class="dot"></span> In progress &middot; preprint planned for 2027</p>
-            <h3>An open benchmark for demographic bias in LLM resume screening</h3>
-            <p>
-              Companies increasingly use large language models to rank job applicants, but most published audits of these tools rely on private data that nobody else can check.
-              I am building an open, reproducible benchmark: matched pairs of resumes that are identical except for signals such as names and schools,
-              used to measure whether LLM screeners score candidates differently, and to test which mitigation techniques actually reduce the gap.
-            </p>
-            <p>The dataset, evaluation code and results will be released publicly so others can audit new models the same way.</p>
+            <p class="status-pill status-amber"><span class="dot"></span> In progress</p>
+            <h3>FairScreen</h3>
+            <p>I am currently building FairScreen, an LLM-based resume screener that ranks applicants for a job with cited evidence and includes a built-in test for demographic bias: whether the ranking changes when only a name, gender, school or age signal changes.</p>
           </div>
-          <ul class="research-list">
-            <li><i class="fa-solid fa-flask" aria-hidden="true"></i><div><strong>Method</strong><span>Matched-pair resume generation, LLM scoring, fairness metrics with statistical testing</span></div></li>
-            <li><i class="fa-solid fa-microchip" aria-hidden="true"></i><div><strong>Models</strong><span>Open-weight and hosted LLMs, run locally and through APIs</span></div></li>
-            <li><i class="fa-solid fa-box-open" aria-hidden="true"></i><div><strong>Output</strong><span>Open dataset, evaluation harness and paper</span></div></li>
-          </ul>
         </div>
       </div>
     </section>

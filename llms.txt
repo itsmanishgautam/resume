@@ -18,7 +18,7 @@
 
 ## Research
 
-- Open benchmark for demographic bias in LLM resume screening (in progress, preprint planned for 2027): matched-pair resumes, LLM scoring, fairness metrics with statistical testing, and mitigation experiments. Dataset and code to be released publicly.
+- FairScreen (in progress): an LLM-based resume screener that ranks applicants with cited evidence and includes a built-in demographic bias test.
 
 ## Projects
 
